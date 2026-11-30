@@ -1,13 +1,4 @@
-# EMPIRE Creator Studio V7
+# EMPIRE V8 — Gemini edition
+Deploy as static files to Vercel or GitHub Pages. No build command. Upload index.html and assets/ at root. Obtain a Gemini key from https://aistudio.google.com/apikey. Enter it in settings; it is not persisted. Browser calls Google directly; do not embed a key in public source. Public multi-user deployment needs a server-side proxy with authentication and rate limits.
 
-## GitHub Pages
-1. Buat repository GitHub (public untuk Pages gratis).
-2. Ekstrak ZIP. Upload isi folder ZIP: index.html, assets/, README.md dan .nojekyll ke root repository.
-3. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
-4. Buka URL yang ditampilkan GitHub Pages setelah deployment selesai.
-
-## Penggunaan
-Pilih tab Naskah, Adegan, Audio, dan Proyek. Buat naskah offline atau gunakan AI dengan key pribadi. Upload MP3/WAV, preview, ekspor. Simpan proyek JSON untuk melanjutkan; audio perlu diunggah ulang.
-
-## Keamanan dan kompatibilitas
-Tidak ada server atau API key bawaan. Jangan commit API key. Mode AI mengirim data langsung dari browser ke OpenAI; untuk layanan publik gunakan backend dengan autentikasi dan pembatasan biaya, bukan key bersama. Mode offline tidak membutuhkan API. Ekspor menggunakan MediaRecorder dan Canvas captureStream; dukungan codec, audio, dan performa berbeda antar perangkat. Chrome/Edge desktop disarankan untuk ekspor. Karakter adalah mesh prosedural 3D, bukan model rigged. Subtitle offline menggunakan estimasi waktu; transkripsi online memerlukan API. 
+Generate script and storyboard, copy voice-over, upload MP3/WAV, optionally transcribe, preview, export. Manual mode requires your own script. No generic offline script fallback. Gemini model is editable; availability depends on account. Audio timestamps are AI estimates. Export uses browser MediaRecorder (MP4 where supported, otherwise WebM). Keep tab active. Character rendering remains procedural 3D, not rigged film-quality models. Browser/API/export not end-to-end tested. Audio must be re-uploaded when reopening projects.
