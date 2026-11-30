@@ -5,3 +5,5 @@ Generate script and storyboard, copy voice-over, upload MP3/WAV, optionally tran
 
 
 V8.1: API key tanpa pembatasan prefix, daftar model dari Google, pilihan otomatis/manual. Key tidak disimpan. Model khusus audio/gambar mungkin tidak cocok untuk JSON. Tidak ada naskah contoh otomatis. Deploy ulang seluruh isi ZIP.
+
+V8.2: timeout 45 detik per permintaan, maksimal tiga model otomatis, status dekat tombol, naskah lama dipertahankan sampai respons valid.
